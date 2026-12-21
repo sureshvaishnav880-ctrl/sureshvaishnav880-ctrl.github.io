@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.gymautomation.app",
+        "sha256_cert_fingerprints": ["6D:DE:8D:F2:CF:FF:48:91:1E:BA:25:64:CB:6E:CD:B8:FE:D6:DC:2A:F0:C7:35:92:A7:B9:A5:A6:98:57:A9:DC"]
+      }
+    }]
